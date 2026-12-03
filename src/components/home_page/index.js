@@ -1,4 +1,3 @@
-
 /** @jsxImportSource @emotion/react */
 import React, { useState } from "react";
 import { css } from "@emotion/react";
@@ -8,9 +7,7 @@ import { useRouter } from "next/router";
 import SkillComp from "./comps/skill_comp";
 
 const breakpoints = [576, 768, 1200];
-const mq = facepaint(
-  breakpoints.map((bp) => `@media (min-width: ${bp}px)`)
-);
+const mq = facepaint(breakpoints.map((bp) => `@media (min-width: ${bp}px)`));
 
 const HomePage = () => {
   const router = useRouter();
@@ -50,6 +47,49 @@ const HomePage = () => {
 
   const past_works = [
     {
+  title: "MamiLive",
+  url: "https://mamilive.com/",
+  logo: "mami_logo.svg",
+  bg: "#064E3B",
+  bg_hover: "#022C22",
+  categories: ["all", "mobile applications", "web applications"],
+  description:
+    "A cross-platform live-commerce platform that connects vendors with customers worldwide through interactive live streaming, real-time engagement, and integrated e-commerce experiences.",
+  job_role: [
+    "Architected and developed a real-time live streaming experience using Socket.IO and WebRTC, enabling seamless communication and interaction between vendors and customers.",
+    "Engineered a responsive, high-performance live streaming interface optimized for smooth playback and real-time interactions across web browsers.",
+    "Developed cross-platform mobile applications for Android and iOS using Next.js, React, and Capacitor, integrating interactive animations and responsive user experiences.",
+    "Implemented backend services and real-time application functionality using Node.js, Express, and Sequelize.",
+  ],
+  tools: [
+    "React",
+    "CSS",
+    "Next.js",
+    "Capacitor",
+    "Framer Motion",
+    "Emotion",
+    "Socket.IO",
+    "WebRTC",
+    "Express",
+    "Node.js",
+    "Sequelize",
+  ],
+},
+    {
+      title: "Winners Coaching Room",
+      url: "https://winnerscoachingroom.com/",
+      logo: "winners_logo.webp",
+      bg: "#18181B",
+      bg_hover: "#27272A",
+      categories: ["all", "web applications"],
+      description:
+        "A WordPress-powered Learning Management System (LMS) built for a Forex trading education platform, providing structured course delivery and student management for over 1,000 learners worldwide.",
+      job_role: [
+        "Designed and developed an LMS platform with student management and online learning capabilities, supporting over 1,000 students worldwide.",
+      ],
+      tools: ["Wordpress", "WP Bakery"],
+    },
+    {
       title: "Federal Ministry Of Labour And Employment, Nigeria",
       url: "https://portal.osh.gov.ng/",
       logo: "osh_nigeria.svg",
@@ -57,9 +97,9 @@ const HomePage = () => {
       bg_hover: "#1a7d65",
       categories: ["all", "web applications"],
       description:
-        "A web application managing the processes of the Federal Ministry Of Labour And Employment.",
+        "A large-scale government digital platform developed to streamline factory registration, occupational health and safety administration, and industrial accident reporting across Nigeria.",
       job_role: [
-        "Collaborated with a team of 5 developers to build a large-scale government web platform with over 5 interconnected web applications for registration and accident management of factories in Nigeria.",
+        "Collaborated with a team of five developers to design and develop a large-scale government platform comprising over five interconnected web applications for factory registration, occupational safety, and industrial accident management across Nigeria.",
       ],
       tools: ["React", "Next.js", "Emotion.js"],
     },
@@ -70,11 +110,12 @@ const HomePage = () => {
       bg: "#111",
       bg_hover: "#000",
       categories: ["all", "mobile applications"],
-      description: "A movie streaming mobile application.",
+      description:
+        "A cross-platform mobile streaming application that enables users to discover, access, save, and download video content, complemented by a web-based content management dashboard.",
       job_role: [
-        "Built an interactive mobile movie streaming application with features for saving and downloading media from social platforms.",
-        "Worked on the web dashboard for uploading and managing Petmax movies and movie categories.",
-        "Built the application using Next.js, Emotion, Framer Motion and Capacitor, compiling it into Android and iOS applications.",
+        "Designed and developed an interactive mobile streaming application with features for accessing, saving, and downloading media from social platforms.",
+        "Developed and maintained a web-based administration dashboard for uploading, organizing, and managing movies and content categories.",
+        "Implemented cross-platform mobile functionality using Next.js, React, Capacitor, Framer Motion, and Emotion, delivering applications for both Android and iOS.",
       ],
       tools: [
         "React",
@@ -96,10 +137,10 @@ const HomePage = () => {
       bg_hover: "#07344b",
       categories: ["all", "mobile applications"],
       description:
-        "Favvii is a mobile platform connecting students with restaurants, brands, services, and events.",
+        "A multi-service mobile platform connecting students with restaurants, businesses, service providers, and event organizers through a unified digital ecosystem.",
       job_role: [
-        "Led a team of designers, marketers, and engineers to build the Favvii Android and iOS mobile application.",
-        "Worked with the team on the web dashboard for uploading and managing vendor accounts.",
+        "Led a cross-functional team of designers, marketers, and software engineers in the design and development of Favvii's Android and iOS applications.",
+        "Collaborated on the development of a web-based administration dashboard for managing vendor accounts and platform operations.",
       ],
       tools: [
         "React",
@@ -121,14 +162,13 @@ const HomePage = () => {
       bg_hover: "#b6e5ed",
       categories: ["all", "web applications"],
       description:
-        "A WordPress website for a water-producing company.",
+        "A corporate website developed for a water production company, showcasing its brand, products, and business offerings while establishing a professional online presence.",
       job_role: [
-        "Worked on building a company website for a water-producing business.",
+        "Designed and developed a corporate website for a water production company using WordPress and Elementor, establishing its online presence and showcasing its products and services.",
       ],
       tools: ["WordPress", "Elementor"],
     },
   ];
-
   const categories = [
     { title: "all" },
     { title: "mobile applications" },
@@ -294,9 +334,7 @@ const HomePage = () => {
               })}
             >
               Building digital
-              <span css={{ color: "#99998e" }}>
-                {" "}experiences{" "}
-              </span>
+              <span css={{ color: "#99998e" }}> experiences </span>
               that make an impact.
             </h1>
 
@@ -310,12 +348,9 @@ const HomePage = () => {
               }}
             >
               Hello, I'm{" "}
-              <strong css={{ color: "#222" }}>
-                Eboigbodin Chukwuyem
-              </strong>
-              . A Software Engineer and Design Engineer with over six
-              years of experience building modern web and mobile
-              applications.
+              <strong css={{ color: "#222" }}>Eboigbodin Chukwuyem</strong>. A
+              Software Engineer and Design Engineer with over six years of
+              experience building modern web and mobile applications.
             </p>
 
             <p
@@ -327,9 +362,9 @@ const HomePage = () => {
                 marginTop: 12,
               }}
             >
-              I specialize in transforming product ideas and design
-              concepts into high-fidelity, interactive experiences,
-              bridging the gap between design and engineering.
+              I specialize in transforming product ideas and design concepts
+              into high-fidelity, interactive experiences, bridging the gap
+              between design and engineering.
             </p>
 
             <div
@@ -517,8 +552,8 @@ const HomePage = () => {
                   marginTop: 12,
                 }}
               >
-                Technologies I use to bring ideas and digital
-                experiences to life.
+                Technologies I use to bring ideas and digital experiences to
+                life.
               </p>
             </div>
 
@@ -556,6 +591,329 @@ const HomePage = () => {
             </div>
           </div>
         </section>
+
+       
+{/* FEATURED PROJECT */}
+
+<section
+  id="featured"
+  css={{
+    padding: "100px 0px 30px",
+  }}
+>
+  {/* SECTION HEADER */}
+
+  <div
+    css={{
+      marginBottom: 35,
+    }}
+  >
+    <div
+      css={{
+        fontSize: 13,
+        fontWeight: 800,
+        letterSpacing: 2,
+        color: "#999",
+      }}
+    >
+      FEATURED PROJECT
+    </div>
+
+    <h2
+      css={mq({
+        fontSize: [40, 52, 64],
+        letterSpacing: "-3px",
+        lineHeight: 1.1,
+        margin: "14px 0px 0px",
+        fontWeight: 800,
+      })}
+    >
+      Built in a month.
+    </h2>
+
+    <p
+      css={{
+        color: "#888",
+        fontSize: 16,
+        lineHeight: 1.8,
+        maxWidth: 650,
+        marginTop: 15,
+      }}
+    >
+      From concept to a fully functional live-commerce platform
+      in just 30 days. MamiLive showcases rapid product
+      development, real-time engineering, cross-platform
+      development, and AI-assisted software engineering using
+      ChatGPT.
+    </p>
+  </div>
+
+  {/* FEATURED PROJECT CARD */}
+
+  <motion.article
+    initial={{ opacity: 0, y: 25 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    viewport={{ once: true, amount: 0.15 }}
+    transition={{ duration: 0.6 }}
+    css={{
+      background: "#fff",
+      border: "1px solid #eaeae6",
+      borderRadius: 18,
+      padding: 18,
+      overflow: "hidden",
+    }}
+  >
+    {/* PROJECT BANNER */}
+
+    <a
+      href="https://mamilive.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+      css={{
+        display: "block",
+        textDecoration: "none",
+      }}
+    >
+      <motion.div
+        whileHover={{ scale: 0.99 }}
+        css={{
+          minHeight: 280,
+          borderRadius: 12,
+          background: "linear-gradient(135deg, #064E3B, #022C22)",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          overflow: "hidden",
+          padding: 35,
+        }}
+      >
+        <img
+          src="home/past_works/mami_logo.svg"
+          alt="MamiLive"
+          css={{
+            width: "auto",
+            height: "auto",
+            maxWidth: "65%",
+            maxHeight: 150,
+            objectFit: "contain",
+          }}
+        />
+      </motion.div>
+    </a>
+
+    {/* PROJECT DETAILS */}
+
+    <div
+      css={{
+        padding: "28px 10px 12px",
+      }}
+    >
+      {/* PROJECT BADGES */}
+
+      <div
+        css={{
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+          flexWrap: "wrap",
+          gap: 12,
+        }}
+      >
+        <span
+          css={{
+            fontSize: 12,
+            fontWeight: 800,
+            letterSpacing: 1.5,
+            color: "#064E3B",
+            background: "#e7f3ed",
+            padding: "9px 13px",
+            borderRadius: 30,
+          }}
+        >
+          COMPLETED IN 30 DAYS
+        </span>
+
+        <span
+          css={{
+            fontSize: 13,
+            fontWeight: 700,
+            color: "#999",
+          }}
+        >
+          LIVE COMMERCE · WEB · MOBILE
+        </span>
+      </div>
+
+      <h3
+        css={mq({
+          fontSize: [30, 38, 46],
+          letterSpacing: "-2px",
+          fontWeight: 800,
+          margin: "22px 0px 0px",
+        })}
+      >
+        MamiLive
+      </h3>
+
+      <p
+        css={{
+          color: "#777",
+          fontSize: 16,
+          lineHeight: 1.9,
+          maxWidth: 750,
+          marginTop: 12,
+        }}
+      >
+        A cross-platform live-commerce platform connecting
+        vendors with customers worldwide through interactive
+        live streaming, real-time engagement, and integrated
+        e-commerce experiences.
+      </p>
+
+      {/* PROJECT HIGHLIGHTS */}
+
+      <div
+        css={mq({
+          display: "grid",
+          gridTemplateColumns: [
+            "1fr",
+            "1fr 1fr",
+            "1fr 1fr 1fr 1fr",
+          ],
+          gap: 25,
+          marginTop: 35,
+          padding: "28px 0px",
+          borderTop: "1px solid #eee",
+          borderBottom: "1px solid #eee",
+        })}
+      >
+        {[
+          {
+            title: "01",
+            label: "Rapid Development",
+            description:
+              "Concept to functional product in just 30 days.",
+          },
+          {
+            title: "02",
+            label: "Real-time Engineering",
+            description:
+              "Live streaming and communication powered by WebRTC and Socket.IO.",
+          },
+          {
+            title: "03",
+            label: "AI-assisted Development",
+            description:
+              "Leveraged ChatGPT for problem-solving, implementation support, and accelerating development workflows.",
+          },
+          {
+            title: "04",
+            label: "Cross-platform",
+            description:
+              "Unified experiences across web, Android, and iOS.",
+          },
+        ].map((item) => (
+          <div key={item.title}>
+            <div
+              css={{
+                fontSize: 13,
+                color: "#aaa",
+                fontWeight: 800,
+              }}
+            >
+              {item.title}
+            </div>
+
+            <h4
+              css={{
+                fontSize: 17,
+                margin: "10px 0px 6px",
+                fontWeight: 800,
+              }}
+            >
+              {item.label}
+            </h4>
+
+            <p
+              css={{
+                color: "#888",
+                fontSize: 14,
+                lineHeight: 1.7,
+                margin: 0,
+              }}
+            >
+              {item.description}
+            </p>
+          </div>
+        ))}
+      </div>
+
+      {/* TECHNOLOGIES */}
+
+      <div
+        css={{
+          display: "flex",
+          flexWrap: "wrap",
+          gap: 8,
+          marginTop: 25,
+        }}
+      >
+        {[
+          "React",
+          "Next.js",
+          "Capacitor",
+          "WebRTC",
+          "Socket.IO",
+          "Node.js",
+          "Express",
+          "Sequelize",
+          "Framer Motion",
+          "Emotion",
+          "ChatGPT",
+        ].map((tool) => (
+          <span
+            key={tool}
+            css={{
+              background: "#f1f1ed",
+              color: "#666",
+              borderRadius: 5,
+              padding: "8px 11px",
+              fontSize: 13,
+              fontWeight: 700,
+            }}
+          >
+            {tool}
+          </span>
+        ))}
+      </div>
+
+      {/* PROJECT LINK */}
+
+      <a
+        href="https://mamilive.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        css={{
+          display: "inline-flex",
+          alignItems: "center",
+          gap: 10,
+          marginTop: 30,
+          color: "#064E3B",
+          fontSize: 15,
+          fontWeight: 800,
+          textDecoration: "none",
+          transition: "all .2s",
+          ":hover": {
+            gap: 16,
+          },
+        }}
+      >
+        Explore MamiLive <span>↗</span>
+      </a>
+    </div>
+  </motion.article>
+</section>
+
 
         {/* PROJECTS */}
 
@@ -606,8 +964,7 @@ const HomePage = () => {
                   marginTop: 12,
                 }}
               >
-                A selection of products and applications I've
-                contributed to.
+                A selection of products and applications I've contributed to.
               </p>
             </div>
 
@@ -633,13 +990,8 @@ const HomePage = () => {
                     textTransform: "capitalize",
                     cursor: "pointer",
                     background:
-                      selected === category.title
-                        ? "#171717"
-                        : "#efefea",
-                    color:
-                      selected === category.title
-                        ? "#fff"
-                        : "#777",
+                      selected === category.title ? "#171717" : "#efefea",
+                    color: selected === category.title ? "#fff" : "#777",
                     transition: "all .2s",
                   }}
                 >
@@ -660,9 +1012,7 @@ const HomePage = () => {
           >
             <AnimatePresence mode="popLayout">
               {past_works
-                .filter((work) =>
-                  work.categories.includes(selected)
-                )
+                .filter((work) => work.categories.includes(selected))
                 .map((work, index) => (
                   <motion.article
                     key={work.title}
@@ -673,11 +1023,7 @@ const HomePage = () => {
                     transition={{ duration: 0.35 }}
                     css={mq({
                       display: "grid",
-                      gridTemplateColumns: [
-                        "1fr",
-                        "1fr",
-                        "1.05fr .95fr",
-                      ],
+                      gridTemplateColumns: ["1fr", "1fr", "1.05fr .95fr"],
                       gap: [20, 25, 40],
                       padding: [13, 18, 22],
                       background: "#fff",
@@ -904,9 +1250,7 @@ const HomePage = () => {
               })}
             >
               Let's build something
-              <span css={{ color: "#999" }}>
-                {" "}meaningful.
-              </span>
+              <span css={{ color: "#999" }}> meaningful.</span>
             </h2>
 
             <p
@@ -918,8 +1262,8 @@ const HomePage = () => {
                 margin: "20px auto 30px",
               }}
             >
-              Have an idea, an opportunity, or simply want to
-              connect? I'd love to hear from you.
+              Have an idea, an opportunity, or simply want to connect? I'd love
+              to hear from you.
             </p>
 
             <motion.a

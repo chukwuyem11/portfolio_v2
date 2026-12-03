@@ -33,15 +33,47 @@ const ResumePageComp = () => {
       },
     ],
 
-    about:
-      "Software Engineer and Design Engineer with over six years of experience developing modern web and mobile applications. Experienced in translating product requirements and design concepts into responsive, high-quality digital solutions. Skilled in building interactive user interfaces, developing application features, integrating third-party services and creating cross-platform mobile applications. Combines strong frontend development capabilities with backend experience and a keen eye for user experience, performance and maintainable code.",
-
-    education: [
+    personal_information: [
       {
-        qualification: "Bachelor of Science, Economics, Feb 21, 2025",
-        university: "University of Ibadan - Ibadan, Oyo state, Nigeria",
+        label: "Date of Birth",
+        value: "11 / 07 / 1999",
+      },
+      {
+        label: "Country",
+        value: "Nigeria",
+      },
+      {
+        label: "State of Origin",
+        value: "Edo State",
+      },
+      {
+        label: "Local Government Area",
+        value: "Orhionmwon",
+      },
+      {
+        label: "Primary School",
+        value: "Grandmate primary and secondary school (2004 - 2009)",
+      },
+      {
+        label: "Secondary School",
+        value: "SMA College (2010 - 2009)",
+      },
+      {
+        label: "University",
+        value: "University of Ibadan",
+      },
+      {
+        label: "Qualification",
+        value: "Bachelor of Science (B.Sc.), Economics",
+      },
+      {
+        label: "Graduation Date",
+        value: "February 21, 2025",
       },
     ],
+
+    about:
+      "Software Engineer and Design Engineer with over six years of experience developing modern web and mobile applications. Experienced in translating product requirements and design concepts into responsive, high-quality digital solutions. Skilled in building interactive user interfaces, developing application features, integrating third-party services and creating cross-platform mobile applications. Combines strong frontend development capabilities with backend experience and a keen eye for user experience, performance and maintainable code.",
 
     skills: [
       {
@@ -86,29 +118,70 @@ const ResumePageComp = () => {
     ],
 
     past_works: [
-    {
-  title: "Favvii",
-  role_type: "Remote",
-  period: "February 2022 – present",
-  position: "Mobile Application Developer",
+
+       {
+  title: "MamiLive",
+    role_type: "Remote",
+        period: "February 2025 – Present",
+        position: "Mobile Application Developer",
   description:
-    "Development of a cross-platform student lifestyle platform connecting users with restaurants, brands, services and campus events.",
+    "A cross-platform live-commerce platform that connects vendors with customers worldwide through interactive live streaming, real-time engagement, and integrated e-commerce experiences.",
   job_role: [
-    "Led a multidisciplinary team of designers, marketers and engineers in the development of Favvii's Android and iOS applications.",
-    "Collaborated with the team to develop a web-based dashboard for managing vendor accounts and platform operations.",
-    "Contributed to building an engaging mobile experience that connects students with businesses, services and opportunities within their community."
+    "Architected and developed a real-time live streaming experience using Socket.IO and WebRTC, enabling seamless communication and interaction between vendors and customers.",
+    "Engineered a responsive, high-performance live streaming interface optimized for smooth playback and real-time interactions across web browsers.",
+    "Developed cross-platform mobile applications for Android and iOS using Next.js, React, and Capacitor, integrating interactive animations and responsive user experiences.",
+    "Implemented backend services and real-time application functionality using Node.js, Express, and Sequelize.",
   ],
   tools: [
     "React",
+    "CSS",
     "Next.js",
     "Capacitor",
     "Framer Motion",
-    "Emotion.js",
-    "Express.js",
+    "Emotion",
+    "Socket.IO",
+    "WebRTC",
+    "Express",
     "Node.js",
-    "Sequelize"
+    "Sequelize",
   ],
 },
+    {
+      title: "Winners Coaching Room",
+       role_type: "Remote",
+        period: "August 2026",
+        position: "Mobile Application Developer",
+      description:
+        "A WordPress-powered Learning Management System (LMS) built for a Forex trading education platform, providing structured course delivery and student management for over 1,000 learners worldwide.",
+      job_role: [
+        "Designed and developed an LMS platform with student management and online learning capabilities, supporting over 1,000 students worldwide.",
+      ],
+      tools: ["Wordpress", "WP Bakery"],
+    },
+      {
+        title: "Favvii",
+        role_type: "Remote",
+        period: "February 2022 – Present",
+        position: "Mobile Application Developer",
+        description:
+          "Development of a cross-platform student lifestyle platform connecting users with restaurants, brands, services and campus events.",
+        job_role: [
+          "Led a multidisciplinary team of designers, marketers and engineers in the development of Favvii's Android and iOS applications.",
+          "Collaborated with the team to develop a web-based dashboard for managing vendor accounts and platform operations.",
+          "Contributed to building an engaging mobile experience that connects students with businesses, services and opportunities within their community.",
+        ],
+        tools: [
+          "React",
+          "Next.js",
+          "Capacitor",
+          "Framer Motion",
+          "Emotion.js",
+          "Express.js",
+          "Node.js",
+          "Sequelize",
+        ],
+      },
+      
       {
         title: "Federal Ministry of Labour and Employment, Nigeria",
         role_type: "Remote",
@@ -383,21 +456,46 @@ const ResumePageComp = () => {
       flex: 1,
     },
 
+    personalInfoGrid: {
+      display: "grid",
+      gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+      columnGap: 24,
+      rowGap: 13,
+
+      "@media screen and (max-width: 500px)": {
+        gridTemplateColumns: "1fr",
+      },
+    },
+
+    personalInfoItem: {
+      display: "flex",
+      flexDirection: "column",
+      gap: 4,
+      minWidth: 0,
+    },
+
+    personalInfoLabel: {
+      fontSize: 13,
+      fontWeight: 700,
+      color: "#777",
+      textTransform: "uppercase",
+      letterSpacing: ".5px",
+    },
+
+    personalInfoValue: {
+      fontSize: 16,
+      fontWeight: 600,
+      lineHeight: 1.5,
+      color: "#333",
+      overflowWrap: "anywhere",
+    },
+
     about: {
       fontSize: 16,
       lineHeight: 1.8,
       color: "#444",
       margin: 0,
       textAlign: "justify",
-    },
-
-    educationItem: {
-      display: "flex",
-      alignItems: "center",
-      fontSize: 16,
-      lineHeight: 1.65,
-      fontWeight: 600,
-      color: "#333",
     },
 
     skillGroups: {
@@ -682,7 +780,35 @@ const ResumePageComp = () => {
 
           <section className="resume-section" css={styles.section}>
             <div css={styles.sectionHeading}>
-              <div css={styles.sectionTitle}>Professional Summary</div>
+              <div css={styles.sectionTitle}>
+                Personal Information
+              </div>
+              <div css={styles.headingLine} />
+            </div>
+
+            <div css={styles.personalInfoGrid}>
+              {portfolio.personal_information.map((item) => (
+                <div
+                  key={item.label}
+                  css={styles.personalInfoItem}
+                >
+                  <div css={styles.personalInfoLabel}>
+                    {item.label}
+                  </div>
+
+                  <div css={styles.personalInfoValue}>
+                    {item.value}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section className="resume-section" css={styles.section}>
+            <div css={styles.sectionHeading}>
+              <div css={styles.sectionTitle}>
+                Professional Summary
+              </div>
               <div css={styles.headingLine} />
             </div>
 
@@ -691,26 +817,9 @@ const ResumePageComp = () => {
 
           <section className="resume-section" css={styles.section}>
             <div css={styles.sectionHeading}>
-              <div css={styles.sectionTitle}>Education</div>
-              <div css={styles.headingLine} />
-            </div>
-
-            {portfolio.education.map((item, index) => (
-              <div key={index}>
-                <div css={styles.educationItem}>
-                  {item.qualification}
-                </div>
-
-                <div css={styles.educationItem}>
-                  {item.university}
-                </div>
+              <div css={styles.sectionTitle}>
+                Technical Skills
               </div>
-            ))}
-          </section>
-
-          <section className="resume-section" css={styles.section}>
-            <div css={styles.sectionHeading}>
-              <div css={styles.sectionTitle}>Technical Skills</div>
               <div css={styles.headingLine} />
             </div>
 
@@ -735,7 +844,9 @@ const ResumePageComp = () => {
 
           <section className="resume-section" css={styles.section}>
             <div css={styles.sectionHeading}>
-              <div css={styles.sectionTitle}>Professional Experience</div>
+              <div css={styles.sectionTitle}>
+                Professional Experience
+              </div>
               <div css={styles.headingLine} />
             </div>
 
